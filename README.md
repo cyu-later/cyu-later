@@ -1,4 +1,6 @@
-## Hi there 👋
+Math/CS @Princeton
+
+Currently doing a senior thesis on rank-query algorithms in theoretical CS which involves probabilistic data structures (think CountSketch) and communication protocols
 
 <!--
 **cyu-later/cyu-later** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
